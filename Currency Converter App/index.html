@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <!-- <img src="https://flagsapi.com/BE/shiny/32.png"> -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <div class="rect1">
+                <input type="text" id="search" placeholder="Search Currency Code & find Country Name">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="two-currencies">
+                <div class="first">
+                    
+                </div>
+                <div class="second">
+
+                </div>
+            </div>
+        </div>
+        <div class="box">
+            <form>
+                <h1>Currency Converter</h1>
+                <label>Enter Amount :
+                    <input type="text" id="amount" value="1">
+                </label>
+                <div class="from-to">
+                    <span>From</span>
+                    <span>To</span>
+                </div>
+                <div class="currency-selector">
+                    <div class="flag-and-options fromCurr">
+                        <img src="https://flagsapi.com/AE/shiny/32.png">
+                       <!-- Add Countries here -->
+                    </div>
+                    <i class="fa-solid fa-exchange"></i>
+                    <div class="flag-and-options toCurr">
+                        <img src="https://flagsapi.com/AE/shiny/32.png">
+                        <!-- Add Countries here -->
+                    </div>
+
+                </div>
+                <h2 class="display-resluts">Results Will Show Here.</h2>
+                <button id="btn">Convert Currency</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="countryCode.js"></script>
+    <script src="currency.js"></script>
+</body>
+</html>
